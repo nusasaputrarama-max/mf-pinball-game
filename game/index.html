@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA FLIPPER — a pinball game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #070418; min-height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: Arial, sans-serif; }
+  canvas { width: min(1240px, 100vw); height: auto; display: block; }
+  p { color: #94a3b8; font-size: 13px; margin: 10px 0 20px; text-align: center; }
+  p b { color: #e2e8f0; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1240" height="800"></canvas>
+  <p><b>Z / ←</b> left flipper &nbsp;·&nbsp; <b>/ or →</b> right flipper &nbsp;·&nbsp; hold <b>SPACE</b> to charge the plunger, release to launch &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>N</b> new game</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
